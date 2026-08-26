@@ -18,7 +18,7 @@ export const programs: readonly Program[] = [
     ],
     result: "Спокойствие, ясность, чувство «я понимаю себя» и направление, куда двигаться дальше.",
     duration: "Продолжительность сессии: 90 минут",
-    price: "200 000 тенге",
+    price: "",
     image: "https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1777399346/compas_gfcxzh.webp"
   },
   {
