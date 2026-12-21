@@ -143,7 +143,7 @@ import { siteConfig } from "@/config/site";
 
     .hero__content {
       width: 100%;
-      padding-block: 36vw 32px;
+      padding-block: calc(136px + 34vw) 32px;
     }
 
     .hero__description {
@@ -157,7 +157,8 @@ import { siteConfig } from "@/config/site";
 
   @media (max-width: 767px) {
     .hero {
-      min-height: auto;
+      --hero-image-top: 184px;
+      min-height: 100svh;
     }
 
     .hero .section__inner {
@@ -166,7 +167,7 @@ import { siteConfig } from "@/config/site";
     }
 
     .hero .section-bg img {
-      top: 184px;
+      top: var(--hero-image-top);
       right: auto;
       bottom: auto;
       left: 2%;
@@ -178,7 +179,7 @@ import { siteConfig } from "@/config/site";
     }
 
     .hero__content {
-      padding-top: max(320px, 58vw);
+      padding-top: calc(var(--hero-image-top) + 36vw);
     }
 
     .hero__title {
@@ -192,6 +193,10 @@ import { siteConfig } from "@/config/site";
   }
 
   @media (max-width: 479px) {
+    .hero {
+      --hero-image-top: clamp(92px, 100svh - 500px, 224px);
+    }
+
     .hero .section__inner {
       padding-right: 12px;
       padding-left: 24px;

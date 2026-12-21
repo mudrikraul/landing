@@ -84,7 +84,9 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
     position: relative;
     z-index: 2;
     margin-left: 54%;
-    padding: clamp(140px, 13vw, 190px) 5% 88px 0;
+    padding: clamp(140px, 13vw, 190px) 0 88px;
+    /* Keep the text clear of the fixed discussion button. */
+    padding-right: max(5%, 190px - (100vw - 100%) / 2);
   }
 
   .about__content p {
@@ -119,6 +121,16 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
     border-color: #ff7d1a;
     background-color: #ff7d1a;
     color: #080808;
+  }
+
+  @media (min-width: 1025px) and (max-width: 1199px) {
+    .about__content {
+      margin-left: 51%;
+    }
+
+    .about__button {
+      font-size: 18px;
+    }
   }
 
   @media (max-width: 1024px) {

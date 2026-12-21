@@ -51,7 +51,7 @@ const rightLinks = methodLinks.filter((item) => item.desktopColumn === "right").
     z-index: 2;
     width: 100%;
     max-width: none;
-    margin-top: clamp(112px, 14vw, 188px);
+    margin-top: clamp(40px, 100svh - 660px, min(14vw, 188px));
   }
 
   .method__columns {
@@ -80,7 +80,7 @@ const rightLinks = methodLinks.filter((item) => item.desktopColumn === "right").
     align-items: flex-end;
     justify-self: end;
     width: 100%;
-    padding-top: 64px;
+    padding-top: clamp(0px, 100svh - 680px, 64px);
   }
 
   .method__link {

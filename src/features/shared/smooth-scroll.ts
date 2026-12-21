@@ -78,5 +78,6 @@ export function scrollWindowTo(top: number, duration = DEFAULT_SCROLL_DURATION_M
 }
 
 export function scrollElementToTop(element: Element, duration?: number): Promise<void> {
-  return scrollWindowTo(element.getBoundingClientRect().top + window.scrollY, duration);
+  const margin = Number.parseFloat(window.getComputedStyle(element).scrollMarginTop) || 0;
+  return scrollWindowTo(element.getBoundingClientRect().top + window.scrollY - margin, duration);
 }

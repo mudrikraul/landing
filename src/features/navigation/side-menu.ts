@@ -23,7 +23,8 @@ export function initSideMenu(): void {
     menuOverlay.classList.toggle("is-open", isOpen);
     document.body.classList.toggle("menu-open", isOpen);
     openButton.setAttribute("aria-expanded", String(isOpen));
-    openButton.setAttribute("aria-hidden", String(isOpen));
+    sideMenu.inert = !isOpen;
+    (isOpen ? closeButton : openButton).focus({ preventScroll: true });
     sideMenu.setAttribute("aria-hidden", String(!isOpen));
     syncBodyLock();
   };

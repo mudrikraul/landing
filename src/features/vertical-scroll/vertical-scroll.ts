@@ -49,7 +49,8 @@ export function initVerticalScroll(): void {
   let transitionId = 0;
 
   const canEnable = (): boolean => desktopMedia.matches && !reducedMotionMedia.matches;
-  const canIntercept = (): boolean => isEnabled && !hasOpenDialog() && !hasEditableFocus();
+  const canIntercept = (): boolean =>
+    isEnabled && !document.body.classList.contains("menu-open") && !hasOpenDialog() && !hasEditableFocus();
 
   const dispatchActiveSection = (section: HTMLElement): void => {
     if (section.id === activeId) {
@@ -69,15 +70,6 @@ export function initVerticalScroll(): void {
   const getSectionBottom = (section: HTMLElement): number => getSectionTop(section) + section.offsetHeight;
 
   const getMaxScrollY = (): number => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-
-  const getSectionTargetTop = (section: HTMLElement): number => {
-    const sectionTop = getSectionTop(section);
-    const sectionBottom = getSectionBottom(section);
-    const bottomFitTop = sectionBottom - window.innerHeight;
-    const targetTop = Math.max(sectionTop, bottomFitTop);
-
-    return clamp(targetTop, 0, getMaxScrollY());
-  };
 
   const getClosestSectionIndex = (): number => {
     if (sections.length === 0) {
@@ -140,7 +132,7 @@ export function initVerticalScroll(): void {
     });
   };
 
-  const scrollToIndex = (index: number): boolean => {
+  const scrollToIndex = (index: number, alignEnd = false): boolean => {
     if (!isEnabled || sections.length === 0) {
       return false;
     }
@@ -154,7 +146,9 @@ export function initVerticalScroll(): void {
 
     activeIndex = nextIndex;
     dispatchActiveSection(section);
-    scrollToPosition(getSectionTargetTop(section));
+    const top = getSectionTop(section);
+    const target = alignEnd ? Math.max(top, getSectionBottom(section) - window.innerHeight) : top;
+    scrollToPosition(clamp(target, 0, getMaxScrollY()));
     return true;
   };
 
@@ -165,7 +159,7 @@ export function initVerticalScroll(): void {
       return false;
     }
 
-    return scrollToIndex(targetIndex);
+    return scrollToIndex(targetIndex, direction < 0);
   };
 
   const isAtSectionStart = (section: HTMLElement): boolean => window.scrollY <= getSectionTop(section) + EDGE_TOLERANCE;
@@ -225,6 +219,10 @@ export function initVerticalScroll(): void {
       return;
     }
 
+    if (event.key === " " && event.target instanceof Element && event.target.closest("button")) {
+      return;
+    }
+
     const currentSection = sections[getClosestSectionIndex()];
     let direction: 1 | -1 | undefined;
     let targetIndex: number | undefined;
@@ -250,7 +248,7 @@ export function initVerticalScroll(): void {
     }
 
     if (targetIndex !== undefined) {
-      scrollToIndex(targetIndex);
+      scrollToIndex(targetIndex, event.key === "End");
       return;
     }
 
