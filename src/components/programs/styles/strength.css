@@ -156,9 +156,7 @@
 
   .program--strength .program-meta__value {
     color: var(--color-white);
-    font-size: 32px;
     font-weight: 700;
-    line-height: 48px;
     letter-spacing: 0;
   }
 
@@ -368,8 +366,6 @@
 
         .program--strength .program-meta__value {
           color: #000000;
-          font-size: 32px;
-          line-height: 48px;
           letter-spacing: 0;
         }
 

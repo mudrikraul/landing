@@ -2,10 +2,10 @@ import type { SeoConfig } from "@/types/site";
 import { siteConfig } from "./site";
 
 export const homeSeo: SeoConfig = {
-  title: "RMFlow — The way to yourself",
+  title: "Рауль Мудрик | Индивидуальное наставничество 1:1",
   description: siteConfig.description,
   canonicalPath: "/",
-  image: "https://res.cloudinary.com/dohehigsm/image/upload/v1783415638/OG_qcxfmh.png",
+  image: "/rmflow-mentoring.png",
   imageAlt: "Рауль Мудрик и авторские программы RMFlow",
   type: "website",
   structuredData: "home"

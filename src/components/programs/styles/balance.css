@@ -127,9 +127,7 @@
 
   .program--balance .program-meta__value {
     color: var(--color-white);
-    font-size: 32px;
     font-weight: 700;
-    line-height: 48px;
     letter-spacing: 0;
   }
 
@@ -259,7 +257,7 @@
         .program--balance .program__title span {
           display: block;
           color: #000000;
-          font-size: 30px;
+          font-size: min(30px, 8.5vw);
           line-height: 36px;
           letter-spacing: -0.3px;
         }
@@ -317,8 +315,6 @@
 
         .program--balance .program-meta__value {
           color: #000000;
-          font-size: 32px;
-          line-height: 48px;
           letter-spacing: 0;
         }
 

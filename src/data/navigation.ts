@@ -4,14 +4,12 @@ export const navigation: readonly NavItem[] = [
   { label: "Обо мне", href: "#about" },
   { label: "Методика", href: "#method" },
   { label: "Результаты", href: "#trust" },
-  { label: "Галерея", href: "#gallery" },
   { label: "Контакты", href: "#contacts" }
 ];
 
 export const socialLinks: readonly SocialLink[] = [
   { label: "Instagram", href: "https://www.instagram.com/raulmudrik", icon: "instagram" },
-  { label: "Telegram", href: "https://t.me/rmflow", icon: "telegram" },
-  { label: "YouTube", href: "https://www.youtube.com/watch?v=mlY42EZ_NV0&t=1s", icon: "youtube" }
+  { label: "Telegram", href: "https://t.me/rmflow", icon: "telegram" }
 ];
 
 export const methodLinks: readonly MethodLink[] = [

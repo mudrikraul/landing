@@ -5,16 +5,14 @@ import MethodProgramLinks from "@/components/method/MethodProgramLinks.astro";
 
 <section class="section method" id="method" data-scroll-section>
   <div class="section-bg">
-    <img src={siteConfig.methodImage} width="1920" height="1200" alt="What I do" loading="lazy" decoding="async" />
+    <img src={siteConfig.methodImage} width="1920" height="1200" alt="Рауль Мудрик" loading="lazy" decoding="async" />
   </div>
   <div class="section__inner">
     <div class="method__grid">
       <div class="method__copy">
-        <h2 class="section-title">WHAT I DO</h2>
+        <h2 class="section-title">Программы наставничества</h2>
         <p class="section-copy">
-          Elevate your body and make your mark in history.
-          <br />
-          <strong>&#1059;&#1085;&#1080;&#1082;&#1072;&#1083;&#1100;&#1085;&#1072;&#1103; &#1072;&#1074;&#1090;&#1086;&#1088;&#1089;&#1082;&#1072;&#1103; &#1084;&#1077;&#1090;&#1086;&#1076;&#1080;&#1082;&#1072;</strong>
+          <strong>Уникальная авторская методика</strong>
         </p>
       </div>
       <MethodProgramLinks />
@@ -83,9 +81,9 @@ import MethodProgramLinks from "@/components/method/MethodProgramLinks.astro";
     position: relative;
     z-index: 2;
     display: grid;
-    grid-template-columns: auto minmax(280px, 360px);
+    grid-template-columns: minmax(0, 1fr);
     align-items: flex-start;
-    gap: 42px;
+    gap: 8px;
     width: fit-content;
     margin-left: 124px;
   }
@@ -94,9 +92,9 @@ import MethodProgramLinks from "@/components/method/MethodProgramLinks.astro";
     margin: 0;
     color: #082439;
     font-family: var(--font-display);
-    font-size: 56px;
+    font-size: clamp(36px, 3.8vw, 56px);
     font-weight: 400;
-    line-height: 62px;
+    line-height: 1.12;
     letter-spacing: -0.01em;
   }
 
@@ -157,9 +155,9 @@ import MethodProgramLinks from "@/components/method/MethodProgramLinks.astro";
 
     .method__copy .section-title {
       color: var(--color-white);
-      font-size: 48px;
+      font-size: clamp(26px, 8vw, 40px);
       font-weight: 300;
-      line-height: 60px;
+      line-height: 1.2;
       letter-spacing: -0.02em;
     }
 

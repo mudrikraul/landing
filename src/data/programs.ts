@@ -35,7 +35,7 @@ export const programs: readonly Program[] = [
     ],
     result: "Конкретный план действий, внутренний фокус, ясность, создание персональной системы продуктивности тела и мозга.",
     duration: "Продолжительность одной сессии: 120 минут",
-    price: "Курс: 8 сессий",
+    price: "8 сессий · 2 месяца · 1 встреча в неделю",
     image: "https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1777399345/productivity_u0m0ck.webp"
   },
   {
@@ -54,7 +54,7 @@ export const programs: readonly Program[] = [
     ],
     result: "Прилив сил, спокойствие, собранность, устойчивое восприятие действительности. Жизнь Здесь и Сейчас.",
     duration: "Продолжительность одной сессии: 120 минут",
-    price: "Курс: 8 сессий",
+    price: "8 сессий · 2 месяца · 1 встреча в неделю",
     image: "https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1777399345/balans_ngmnzy.webp",
     desktopBackgroundImage: "https://res.cloudinary.com/dohehigsm/image/upload/v1783014783/3333_loej7n.png"
   },
@@ -75,7 +75,7 @@ export const programs: readonly Program[] = [
     bonus: "Бонус к курсу: дыхательная практика",
     result: "Внутренняя сила, уверенность и ощущение «я могу всё».",
     duration: "Продолжительность одной сессии: 120 минут",
-    price: "Курс: 12 сессий",
+    price: "12 сессий · 3 месяца · 1 встреча в неделю",
     image: "https://res.cloudinary.com/dohehigsm/image/upload/v1777399348/system_p2gwdk.png",
     desktopBackgroundImage: "https://res.cloudinary.com/dohehigsm/image/upload/v1783014234/9_q7pwjy.png"
   },
@@ -95,7 +95,7 @@ export const programs: readonly Program[] = [
     ],
     result: "Омоложение, свежесть, прилив энергии, обновленное состояние и ощущение целостности.",
     duration: "Продолжительность одной сессии: 120 минут",
-    price: "Курс: 16 сессий",
+    price: "16 сессий · 4 месяца · 1 встреча в неделю",
     image: "https://res.cloudinary.com/dohehigsm/image/upload/v1777399348/orga_r5jcns.png",
     desktopBackgroundImage: "https://res.cloudinary.com/dohehigsm/image/upload/v1782914352/8_zk406g.png"
   }

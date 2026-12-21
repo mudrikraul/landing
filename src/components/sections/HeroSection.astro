@@ -1,6 +1,5 @@
 ---
 import { siteConfig } from "@/config/site";
-import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
 ---
 
 <section class="section section--photo hero" id="hero" data-scroll-section>
@@ -8,14 +7,14 @@ import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
     <picture>
       <source srcset={siteConfig.heroDesktopImage} media="(min-width: 1440px)" />
       <source srcset={siteConfig.heroLaptopImage} media="(min-width: 1025px)" />
-      <img src={siteConfig.heroImage} width="1920" height="1200" alt="RMFlow hero" fetchpriority="high" decoding="async" />
+      <img src={siteConfig.heroImage} width="1920" height="1200" alt="Рауль Мудрик" fetchpriority="high" decoding="async" />
     </picture>
   </div>
   <div class="section__inner">
     <div class="hero__content">
-      <h1 class="hero__title">The way to<br />yourself...</h1>
+      <h1 class="hero__title">{siteConfig.tagline}</h1>
+      <p class="hero__description">Помогаю принимать важные решения, управлять вниманием и энергией, выстраивать собственную систему действий.</p>
     </div>
-    <HeroMobileGallery />
   </div>
 </section>
 
@@ -74,30 +73,35 @@ import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
   .hero__content {
     position: relative;
     z-index: 2;
-    width: min(100%, 694px);
-    max-width: 694px;
-    padding-top: 191px;
+    width: 58%;
+    padding-block: clamp(116px, 18svh, 191px) 90px;
   }
 
   .hero__title {
     margin: 0;
     font-family: var(--font-display);
-    font-size: 116px;
+    font-size: clamp(38px, 4.65vw, 70px);
     font-weight: 300;
-    line-height: 124px;
+    line-height: 1.12;
     letter-spacing: -0.02em;
     text-transform: uppercase;
-    white-space: nowrap;
+  }
+
+  .hero__description {
+    max-width: min(540px, 41vw);
+    margin: 24px 0 0;
+    font-size: clamp(18px, 1.5vw, 22px);
+    line-height: 1.45;
+    text-wrap: pretty;
   }
 
   @media (min-width: 1025px) and (max-width: 1439px) {
     .hero {
-      min-height: 0;
-      height: min(100svh, calc(100vw * 1920 / 3600));
+      min-height: min(100svh, calc(100vw * 1920 / 3600));
     }
 
     .hero .section__inner {
-      min-height: 100%;
+      min-height: inherit;
       padding: 0 40px;
     }
 
@@ -138,16 +142,17 @@ import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
     }
 
     .hero__content {
-      max-width: 460px;
-      padding-top: 250px;
+      width: 100%;
+      padding-block: 36vw 32px;
+    }
+
+    .hero__description {
+      max-width: 540px;
     }
 
     .hero__title {
-      font-size: 72px;
-      line-height: 84px;
-      letter-spacing: -0.02em;
+      font-size: 6.5vw;
     }
-
   }
 
   @media (max-width: 767px) {
@@ -173,16 +178,17 @@ import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
     }
 
     .hero__content {
-      max-width: 288px;
-      padding-top: 320px;
+      padding-top: max(320px, 58vw);
     }
 
     .hero__title {
-      font-size: 48px;
-      line-height: 60px;
-      letter-spacing: -0.02em;
+      font-size: 8vw;
     }
 
+    .hero__description {
+      margin-top: 16px;
+      font-size: 16px;
+    }
   }
 
   @media (max-width: 479px) {
@@ -196,15 +202,5 @@ import HeroMobileGallery from "@/components/hero/HeroMobileGallery.astro";
       left: auto;
       width: 128%;
     }
-
-    .hero__content {
-      max-width: 288px;
-    }
-
-    .hero__title {
-      font-size: 48px;
-      line-height: 60px;
-    }
-
   }
 </style>

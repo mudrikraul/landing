@@ -1,14 +1,13 @@
 export const siteConfig = {
   name: "RMFlow",
   personName: "Рауль Мудрик",
-  tagline: "The way to yourself...",
+  tagline: "Индивидуальное наставничество 1:1",
   description:
     "Авторские программы Рауля Мудрик для внутренней опоры, продуктивности, эмоционального баланса и силы.",
   defaultUrl: "http://localhost:4321",
   email: "mudrikraul@gmail.com",
   sameAs: [
     "https://t.me/rmflow",
-    "https://www.youtube.com/watch?v=mlY42EZ_NV0&t=1s",
     "https://www.instagram.com/raulmudrik"
   ],
   brandLogo:
@@ -19,8 +18,6 @@ export const siteConfig = {
     "https://res.cloudinary.com/dohehigsm/image/upload/v1783423114/010_ffu32r.png",
   heroDesktopImage:
     "https://res.cloudinary.com/dohehigsm/image/upload/v1782914352/Hero_block_h3qdaw.png",
-  galleryBackground:
-    "https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1777399348/gallery_background_yqrdgw.png",
   methodImage:
     "https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1777399347/whatIDo_chfgaa.png",
   aboutImage:

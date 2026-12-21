@@ -12,7 +12,6 @@ import { socialLinks } from "@/data/navigation";
   <img class="contacts__background" src={siteConfig.heroImage} width="1920" height="1200" alt="Рауль Мудрик" loading="lazy" decoding="async" />
   <div class="contacts__content">
     <h2 class="contacts__title">Контакты</h2>
-    <p class="contacts__tagline">The way to<br />yourself...</p>
     <SocialLinks links={socialLinks} variant="contact" />
   </div>
 </footer>
@@ -89,22 +88,6 @@ import { socialLinks } from "@/data/navigation";
     text-transform: uppercase;
   }
 
-  .contacts__tagline {
-    position: absolute;
-    top: 191px;
-    left: 56px;
-    width: 694px;
-    margin: 0;
-    color: rgba(255, 255, 255, 0.52);
-    font-family: var(--font-display);
-    font-size: 116px;
-    font-weight: 300;
-    line-height: 124px;
-    letter-spacing: -0.02em;
-    text-transform: uppercase;
-    white-space: nowrap;
-  }
-
   .contacts :global(.social-links--contact) {
     position: absolute;
     top: 350px;
@@ -139,12 +122,6 @@ import { socialLinks } from "@/data/navigation";
     .contacts__background--desktop img {
       object-fit: cover;
       object-position: center;
-    }
-
-    .contacts__tagline {
-      left: 40px;
-      font-size: clamp(82px, 8vw, 116px);
-      line-height: 1.05;
     }
 
     .contacts :global(.social-links--contact) {
@@ -182,14 +159,6 @@ import { socialLinks } from "@/data/navigation";
       transform: scale(1.14);
     }
 
-    .contacts__tagline {
-      top: 146px;
-      left: 52px;
-      width: 694px;
-      font-size: 82px;
-      line-height: 92px;
-    }
-
     .contacts :global(.social-links--contact) {
       top: 350px;
       left: 52px;
@@ -204,8 +173,7 @@ import { socialLinks } from "@/data/navigation";
     }
 
     .contacts__background,
-    .contacts__title,
-    .contacts__tagline {
+    .contacts__title {
       display: none;
     }
 

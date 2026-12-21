@@ -131,9 +131,7 @@
 
   .program--rejuvenation .program-meta__value {
     color: #f6f4f0;
-    font-size: 32px;
     font-weight: 700;
-    line-height: 48px;
     letter-spacing: 0;
   }
 
@@ -281,8 +279,6 @@
 
         .program--rejuvenation .program-meta__value {
           color: #000000;
-          font-size: 32px;
-          line-height: 48px;
         }
 
         .program--rejuvenation .program-meta__caption {

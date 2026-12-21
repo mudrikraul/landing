@@ -31,7 +31,7 @@ const imageDimensions: Record<Program["variant"], { width: number; height: numbe
 const { width: imageWidth, height: imageHeight } = imageDimensions[program.variant];
 const imageAlt = program.variant === "rejuvenation"
   ? [program.accentTitle, program.title].filter(Boolean).join(" ")
-  : program.title;
+  : [program.title, program.accentTitle].filter(Boolean).join(" ");
 ---
 
 <section
@@ -99,7 +99,9 @@ const imageAlt = program.variant === "rejuvenation"
           </div>
         </div>
         <div class="program__meta">
-          <div class="program-meta__value">{program.price}</div>
+          {program.price && (
+            <div class="program-meta__value">{program.price.replaceAll(" ·", "\u00a0·")}</div>
+          )}
           <div class="program-meta__caption">{program.duration}</div>
         </div>
       </div>

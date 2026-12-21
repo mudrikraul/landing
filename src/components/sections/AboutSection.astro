@@ -1,6 +1,6 @@
 ---
 import { siteConfig } from "@/config/site";
-import { aboutFacts } from "@/data/profile";
+import { aboutParagraphs } from "@/data/profile";
 
 const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823758/small_avatar_indytk.webp";
 ---
@@ -13,14 +13,7 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
       <img src={mobileAvatar} width="256" height="256" alt="Рауль Мудрик" loading="lazy" decoding="async" />
     </div>
     <div class="about__content">
-      <ul class="about__facts">
-        {aboutFacts.map((fact) => (
-          <li class="about__fact">
-            <span class="about__bullet" aria-hidden="true"></span>
-            <span>{fact}</span>
-          </li>
-        ))}
-      </ul>
+      {aboutParagraphs.map((paragraph) => <p>{paragraph}</p>)}
       <a class="about__button" href="#trust">Почему мне доверяют?</a>
     </div>
   </div>
@@ -88,40 +81,20 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
   }
 
   .about__content {
-    position: absolute;
-    top: clamp(188px, 16.67vw, 240px);
-    right: clamp(40px, 4.45vw, 64px);
-    left: clamp(553px, 54vw, 777px);
+    position: relative;
     z-index: 2;
-    width: auto;
-    max-width: 480px;
+    margin-left: 54%;
+    padding: clamp(140px, 13vw, 190px) 5% 88px 0;
   }
 
-  .about__facts {
-    display: grid;
-    gap: 24px;
+  .about__content p {
     margin: 0;
-    padding: 0;
-    list-style: none;
+    font-size: clamp(16px, 1.36vw, 20px);
+    line-height: 1.4;
   }
 
-  .about__fact {
-    display: grid;
-    grid-template-columns: 12px 1fr;
-    gap: 12px;
-    align-items: start;
-    color: #ffffff;
-    font-size: 20px;
-    font-weight: 400;
-    line-height: 28px;
-  }
-
-  .about__bullet {
-    width: 12px;
-    height: 12px;
-    margin-top: 8px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.24);
+  .about__content p + p {
+    margin-top: 1.2em;
   }
 
   .about__button {
@@ -146,16 +119,6 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
     border-color: #ff7d1a;
     background-color: #ff7d1a;
     color: #080808;
-  }
-
-  @media (min-width: 1025px) and (max-width: 1439px) {
-    .about__inner {
-      max-width: 100%;
-    }
-
-    .about__content {
-      right: 190px;
-    }
   }
 
   @media (max-width: 1024px) {
@@ -197,23 +160,8 @@ const mobileAvatar = "https://res.cloudinary.com/dohehigsm/image/upload/v1779823
     }
 
     .about__content {
-      position: static;
-      width: 100%;
-    }
-
-    .about__facts {
-      gap: 24px;
-    }
-
-    .about__fact {
-      grid-template-columns: 12px 1fr;
-      gap: 12px;
-      font-size: 16px;
-      line-height: 22px;
-    }
-
-    .about__bullet {
-      margin-top: 5px;
+      margin: 0;
+      padding: 0;
     }
 
     .about__button {

@@ -19,17 +19,7 @@ export interface NavItem {
 export interface SocialLink {
   label: string;
   href?: string;
-  icon: "instagram" | "telegram" | "youtube";
-}
-
-export interface GalleryItem {
-  id: string;
-  type: "image" | "youtube";
-  title: string;
-  caption: string;
-  description: string;
-  previewUrl: string;
-  mediaUrl: string;
+  icon: "instagram" | "telegram";
 }
 
 export interface MethodLink {
