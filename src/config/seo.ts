@@ -5,7 +5,7 @@ export const homeSeo: SeoConfig = {
   title: "Рауль Мудрик | Индивидуальное наставничество 1:1",
   description: siteConfig.description,
   canonicalPath: "/",
-  image: "/rmflow-mentoring.png",
+  image: "https://www.rmflow.kz/rmflow-mentoring.png",
   imageAlt: "Рауль Мудрик и авторские программы RMFlow",
   type: "website",
   structuredData: "home"
