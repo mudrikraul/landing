@@ -157,29 +157,39 @@ import { siteConfig } from "@/config/site";
 
   @media (max-width: 767px) {
     .hero {
-      --hero-image-top: 184px;
-      min-height: 100svh;
+      --hero-image-top: clamp(64px, 100svh - 600px, 112px);
+      overflow: visible;
     }
 
-    .hero .section__inner {
-      min-height: auto;
-      padding: 0 24px 36px;
+    .hero .section-bg {
+      bottom: auto;
+      height: auto;
+      min-height: 100%;
+      padding-top: var(--hero-image-top);
+    }
+
+    .hero .section-bg picture,
+    .hero .section-bg img {
+      position: static;
+      display: block;
+      width: 100%;
+      height: auto;
     }
 
     .hero .section-bg img {
-      top: var(--hero-image-top);
-      right: auto;
-      bottom: auto;
-      left: 2%;
-      width: 118%;
-      height: auto;
-      max-width: none;
-      opacity: 1;
-      transform: scale(1.35);
+      transform: none;
+    }
+
+    .hero .section-bg::after {
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.18) 20%, var(--color-black) 100%);
+    }
+
+    .hero .section__inner {
+      padding: 0 24px 16px;
     }
 
     .hero__content {
-      padding-top: calc(var(--hero-image-top) + 36vw);
+      padding-top: calc(var(--hero-image-top) + 56vw);
     }
 
     .hero__title {
@@ -193,19 +203,8 @@ import { siteConfig } from "@/config/site";
   }
 
   @media (max-width: 479px) {
-    .hero {
-      --hero-image-top: clamp(92px, 100svh - 500px, 224px);
-    }
-
     .hero .section__inner {
       padding-right: 12px;
-      padding-left: 24px;
-    }
-
-    .hero .section-bg img {
-      right: -18%;
-      left: auto;
-      width: 128%;
     }
   }
 </style>

@@ -179,6 +179,23 @@ import MethodProgramLinks from "@/components/method/MethodProgramLinks.astro";
 
   }
 
+  @media (max-width: 767px) {
+    .method {
+      background: transparent;
+    }
+  }
+
+  @media (max-width: 767px) and (max-height: 839px) {
+    /* Leave room for the floating contact button beside the heading. */
+    .method__copy {
+      max-width: calc(100% - 108px);
+    }
+
+    .method__copy .section-title {
+      font-size: clamp(18px, 10vw - 15px, 40px);
+    }
+  }
+
   @media (max-width: 479px) {
     .method {
       padding-right: 16px;

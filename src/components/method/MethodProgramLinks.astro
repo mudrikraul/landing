@@ -193,4 +193,10 @@ const rightLinks = methodLinks.filter((item) => item.desktopColumn === "right").
       height: 24px;
     }
   }
+
+  @media (max-width: 767px) {
+    .method__link-label {
+      max-width: calc(100% - 108px);
+    }
+  }
 </style>
