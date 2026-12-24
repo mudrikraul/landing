@@ -2,7 +2,6 @@
     background: #071813;
   }
   .program--balance {
-    --balance-mobile-background-image: url("https://res.cloudinary.com/dohehigsm/image/upload/q_auto/f_auto/v1780153184/smile_ar0jjr.png");
     position: relative;
     min-height: max(100svh, 1024px);
     padding: 0;
@@ -213,23 +212,10 @@
           background-color: #d2d0d3;
           background-image:
             var(--program-mobile-noise-image),
-            var(--balance-mobile-background-image),
             linear-gradient(180deg, #e8e3ea 0%, #d2d0d3 100%);
-          background-position: 0 0, center, center;
-          background-repeat: repeat, no-repeat, no-repeat;
-          background-size: 160px 160px, cover, cover;
-        }
-
-        .program--balance .program__shell::before {
-          position: absolute;
-          inset: 0;
-          border-radius: inherit;
-          background-image: var(--balance-mobile-background-image);
-          background-position: center;
-          background-size: cover;
-          background-repeat: no-repeat;
-          filter: grayscale(1);
-          content: "";
+          background-position: 0 0, center;
+          background-repeat: repeat, no-repeat;
+          background-size: 160px 160px, cover;
         }
 
         .program--balance .program__content {
